@@ -1,0 +1,25 @@
+{
+  "_comment": "微信读书笔记导出配置 - 请填入你的 Cookie 信息",
+  
+  "vid": "YOUR_WR_VID_HERE",
+  "skey": "YOUR_WR_SKEY_HERE",
+  
+  "output_format": "markdown",
+  "output_dir": "/root/workspace/weread-notes",
+  
+  "sync_to_obsidian": true,
+  "obsidian_dir": "/root/workspace/obsidian-sync/03_项目/微信读书笔记",
+  
+  "telegram_notify": true,
+  "telegram_chat_id": "5321620142",
+  
+  "export_highlights": true,
+  "export_thoughts": true,
+  "export_reviews": true,
+  
+  "cron": {
+    "enabled": true,
+    "schedule": "0 9 * * 0",
+    "timezone": "Asia/Shanghai"
+  }
+}
